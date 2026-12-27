@@ -327,3 +327,4 @@
 .payment-qr-area code{font:600 8px 'DM Sans',sans-serif;color:#555448;overflow-wrap:anywhere}
 .payment-qr-area em{font-size:7px;line-height:1.4;color:#a65a32;font-style:normal}
 @media(max-width:650px){.payment-bill{padding:13px;margin:10px 0 13px}.payment-qr-area{grid-template-columns:96px minmax(0,1fr);gap:10px;padding:9px}.payment-qr-svg{width:96px;height:96px}.payment-qr-area>div>b{font-size:17px}}
+.custom-heading{font:700 16px var(--serif)}

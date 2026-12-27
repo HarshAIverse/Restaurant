@@ -10,11 +10,14 @@ export const dishes = [
   { id: 'chicken-biryani', name: 'Chicken dum biryani', category: 'Mains', price: 460, veg: false, tag: 'Slow cooked', description: 'Fragrant basmati, tender chicken, raita', image: 'photo-1565557623262-b51c2513a641' },
   { id: 'dal-khichdi', name: 'Ghee dal khichdi', category: 'Mains', price: 360, veg: true, tag: 'Home in a bowl', description: 'Moong dal, rice, a generous tadka of ghee', image: 'photo-1547592180-85f173990554' },
   { id: 'filter-coffee', name: 'Filter coffee', category: 'Drinks', price: 140, veg: true, tag: 'House blend', description: 'Strong South Indian filter, poured just right', image: 'photo-1517701550927-30cf4ba1dba5' },
-  { id: 'mango-lassi', name: 'Mango lassi', category: 'Drinks', price: 190, veg: true, tag: 'Seasonal', description: 'Alphonso mango, thick yoghurt, cardamom', image: 'photo-1570197788417-0e82375c9371' },
-  { id: 'nimbu-soda', name: 'Nimbu soda', category: 'Drinks', price: 120, veg: true, tag: 'Bright & bubbly', description: 'Fresh lime, soda, black salt, mint', image: 'photo-1513558161293-cdaf765edfd7' },
-  { id: 'gulab-jamun', name: 'Warm gulab jamun', category: 'Sweet things', price: 180, veg: true, tag: 'Made in-house', description: 'Two soft khoya dumplings, rose syrup, pistachio', image: 'photo-1666190092159-36a733acb40b' },
+  { id: 'mango-lassi', name: 'Mango lassi', category: 'Drinks', price: 190, veg: true, tag: 'Seasonal', description: 'Alphonso mango, thick yoghurt, cardamom', image: 'photo-1655476148304-1d1214683af4' },
+  { id: 'nimbu-soda', name: 'Nimbu soda', category: 'Drinks', price: 120, veg: true, tag: 'Bright & bubbly', description: 'Fresh lime, soda, black salt, mint', image: 'photo-1691382075965-3bc7a6db6e3a' },
+  { id: 'gulab-jamun', name: 'Warm gulab jamun', category: 'Sweet things', price: 180, veg: true, tag: 'Made in-house', description: 'Two soft khoya dumplings, rose syrup, pistachio', image: 'photo-1681476747916-8a8fc7e2001e' },
+  { id: 'pav-bhaji', name: 'Mumbai pav bhaji', category: 'Mains', price: 260, veg: true, tag: 'Mumbai street classic', description: 'Buttery toasted pav with slow-cooked spiced vegetables', image: 'photo-1606491956689-2ea866880c84' },
+  { id: 'garlic-naan', name: 'Garlic naan', category: 'Mains', price: 130, veg: true, tag: 'Fresh from the tandoor', description: 'Soft naan with garlic, coriander & butter', image: 'photo-1794336515860-c3584f85ded7' },
+  { id: 'masala-chai', name: 'Masala chai', category: 'Drinks', price: 110, veg: true, tag: 'House brewed', description: 'Black tea simmered with milk and warming spices', image: 'photo-1571934811356-5cc061b6821f' },
 ]
-export const imageFor = (photo, width = 720) => `https://images.unsplash.com/${photo}?auto=format&fit=crop&w=${width}&q=82`
+export const imageFor = (photo, width = 720) => photo.startsWith('http') ? photo : `https://images.unsplash.com/${photo}?auto=format&fit=crop&w=${width}&q=82`
 export const paymentConfig = { vpa: 'maaticafe@upi', payeeName: 'Maati Cafe', demo: true }
 
 export const sampleTables = [
